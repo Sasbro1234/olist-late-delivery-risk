@@ -86,16 +86,6 @@ The analysis creates output folders and writes figures, result tables, and prepa
 - **Evaluation:** chronological training, validation, and test partitions, with boundary orders removed to allow outcome labels to mature.
 - **Model selection:** five classifiers compared with a dummy baseline; Random Forest selected using validation average precision (0.160). The classification threshold (0.46) was selected using validation F1.
 
-## Reported results
-
-On the held-out test set, the selected Random Forest achieved:
-
-| Metric | Result |
-|---|---:|
-| Precision at threshold 0.46 | 6.6% |
-| Recall at threshold 0.46 | 41.2% |
-| Average precision | 0.068 |
-| ROC-AUC | 0.694 |
 
 A separate **top-10% review-queue analysis** selected 1,939 of 19,381 test orders and captured 138 of 673 late orders. This corresponds to 20.5% recall within that capacity-limited queue, 7.1% queue precision, and approximately **2.05× precision lift versus random selection**. This queue policy is distinct from the fixed 0.46 classification threshold.
 
